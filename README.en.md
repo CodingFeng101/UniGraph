@@ -213,10 +213,10 @@ Problems we plan to tackle next:
 
 | Direction | Problem to solve |
 | --- | --- |
-| Schema-chain retrieval | Retrieval only covers the neighborhood of entities mentioned in a question, so multi-hop questions are unreliable; counting, listing and comparison are left to the model to estimate; users cannot see which path led to an answer |
-| Better community detection | Communities are formed from graph topology alone, ignoring semantics and evidence, which yields mixed topics, many tiny fragments, and too many community reports to generate |
-| Learning from human edits | Corrections users make to extraction results are not reused, so later documents repeat the same mistakes, and users have no guidance on which facts most need review |
 | Foundation upgrades | Vectors are stored as text in MySQL and slow down on larger graphs; tables and scanned documents are poorly parsed; fixed-length chunking splits paragraphs and tables |
+| Learning from human edits | Corrections users make to extraction results are not reused, so later documents repeat the same mistakes, and users have no guidance on which facts most need review |
+| Better community detection | Communities are formed from graph topology alone, ignoring semantics and evidence, which yields mixed topics, many tiny fragments, and too many community reports to generate |
+| Schema-chain retrieval | Retrieval only covers the neighborhood of entities mentioned in a question, so multi-hop questions are unreliable; counting, listing and comparison are left to the model to estimate; users cannot see which path led to an answer |
 
 ## 🔒 Security and license
 
