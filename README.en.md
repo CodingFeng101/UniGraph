@@ -207,6 +207,17 @@ See the [deployment guide](docs/DEPLOYMENT.md) for traditional startup, producti
 
 UniGraph is currently in Beta. The complete flow from domain design and knowledge construction to graph exploration and traceable knowledge applications is available. Some advanced capabilities are still being improved, so production-critical use is not recommended yet.
 
+## 🔭 Roadmap
+
+Problems we plan to tackle next:
+
+| Direction | Problem to solve |
+| --- | --- |
+| Schema-chain retrieval | Retrieval only covers the neighborhood of entities mentioned in a question, so multi-hop questions are unreliable; counting, listing and comparison are left to the model to estimate; users cannot see which path led to an answer |
+| Better community detection | Communities are formed from graph topology alone, ignoring semantics and evidence, which yields mixed topics, many tiny fragments, and too many community reports to generate |
+| Learning from human edits | Corrections users make to extraction results are not reused, so later documents repeat the same mistakes, and users have no guidance on which facts most need review |
+| Foundation upgrades | Vectors are stored as text in MySQL and slow down on larger graphs; tables and scanned documents are poorly parsed; fixed-length chunking splits paragraphs and tables |
+
 ## 🔒 Security and license
 
 Do not commit `.env` files, logs, uploaded files, databases, private keys, or real business data. Please report security issues privately according to [SECURITY.md](SECURITY.md).
